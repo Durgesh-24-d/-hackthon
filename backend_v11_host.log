@@ -1,0 +1,308 @@
+Initializing NLP Engine Models...
+Loading Embedding Models...
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57740 - "GET /health HTTP/1.1" 200 OK
+Starting Zenith Absolute Sequential Pipeline...
+INFO:     127.0.0.1:50024 - "POST /process HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57740 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57740 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57740 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57740 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57740 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:50023 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50023 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50023 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50023 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60490 - "GET /health HTTP/1.1" 200 OK
+Starting Zenith Absolute Sequential Pipeline...
+INFO:     127.0.0.1:60492 - "POST /process HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60490 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:65150 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65150 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:64334 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56789 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:64334 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64334 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64334 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64334 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56330 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64334 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64334 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64334 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:55583 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55583 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55583 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54809 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54809 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54809 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58031 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58031 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63251 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+Starting Zenith Absolute Sequential Pipeline...
+INFO:     127.0.0.1:63257 - "POST /process HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58031 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60975 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58031 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58031 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58031 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58031 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63167 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63167 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63167 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:56096 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56096 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56096 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+Starting Zenith Absolute Sequential Pipeline...
+INFO:     127.0.0.1:56098 - "POST /process HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55412 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49870 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55412 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55412 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55412 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55412 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:54060 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54060 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54060 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54677 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+Starting Zenith Absolute Sequential Pipeline...
+INFO:     127.0.0.1:65031 - "POST /process HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54677 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65029 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54677 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54677 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:58010 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58010 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58010 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58010 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50968 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50968 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50968 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50968 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50968 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:56531 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+Starting Zenith Absolute Sequential Pipeline...
+INFO:     127.0.0.1:49207 - "POST /process HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54548 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56329 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54548 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54548 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:58839 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58839 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63917 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63917 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:58839 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58839 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58839 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:54669 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54669 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54669 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:51224 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51224 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55426 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55426 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55426 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+Starting Zenith Absolute Sequential Pipeline...
+INFO:     127.0.0.1:55428 - "POST /process HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59451 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58039 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59451 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:59732 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59512 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:59732 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59732 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59732 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59732 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59732 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:60330 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60330 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60330 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53077 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:55086 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55086 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55086 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55086 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62659 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:56462 - "GET /health HTTP/1.1" 200 OK
+Starting Zenith Absolute Sequential Pipeline...
+INFO:     127.0.0.1:56465 - "POST /process HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56462 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49691 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49691 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62981 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:50048 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:64564 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51339 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:64564 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54487 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:64564 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64564 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64564 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64564 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64564 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64564 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53812 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53812 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53812 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+Starting Zenith Absolute Sequential Pipeline...
+INFO:     127.0.0.1:49682 - "POST /process HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61400 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58836 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61400 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54820 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61400 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:57363 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57363 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57363 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57363 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57363 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57363 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:58206 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58206 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:51706 - "GET /health HTTP/1.1" 200 OK
+Starting Zenith Absolute Sequential Pipeline...
+INFO:     127.0.0.1:51707 - "POST /process HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51706 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63961 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49832 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51706 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51706 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51706 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51706 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:56174 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49832 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56174 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52169 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:49832 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56174 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49832 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56174 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56174 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+Starting Zenith Absolute Sequential Pipeline...
+INFO:     127.0.0.1:62279 - "POST /process HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49832 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57315 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49832 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57315 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49832 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57315 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49832 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49832 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57315 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:63749 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63749 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60368 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:49832 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63749 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49832 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63749 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61155 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+Starting Zenith Absolute Sequential Pipeline...
+INFO:     127.0.0.1:61159 - "POST /process HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63749 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49832 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63749 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49832 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63749 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49832 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49832 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63749 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:53875 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52986 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:53875 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49832 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53875 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61194 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:53875 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49832 - "GET /health HTTP/1.1" 200 OK
+Starting Zenith Absolute Sequential Pipeline...
+INFO:     127.0.0.1:59885 - "POST /process HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53875 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64927 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:49832 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59881 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49832 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53875 - "GET /email_logs HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:59881 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49832 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59881 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49832 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59881 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50650 - "GET /email_logs HTTP/1.1" 500 Internal Server Error

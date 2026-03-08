@@ -1,0 +1,173 @@
+Initializing NLP Engine Models...
+Loading Sentiment Analyzer...
+Sentiment Analyzer Loaded.
+Initializing T5-Small Intelligence Node...
+Loading T5 Tokenizer...
+Loading T5 Model...
+T5 Model Loaded.
+Loading Language Detector...
+Language Detector Loaded.
+Initializing Whisper-Tiny STT Node...
+Loading Embedding Models...
+Embeddings Loaded.
+INFO:     127.0.0.1:49666 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49666 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49666 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61843 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61843 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49666 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49666 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61843 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61843 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49666 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49666 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61843 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61843 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49666 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49666 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61843 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61843 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49666 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49666 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61843 - "GET /health HTTP/1.1" 200 OK
+Starting Zenith Absolute Sequential Pipeline...
+INFO:     127.0.0.1:49693 - "POST /process HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61843 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49666 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49666 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61843 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61843 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49666 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49666 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61843 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61843 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49666 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49666 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61843 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62504 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62504 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62504 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62504 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62504 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62504 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62504 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62504 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62504 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62504 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62504 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62504 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54908 - "GET /dashboard/ HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:54908 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55737 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62504 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60467 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60467 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62504 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60467 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57649 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62504 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /health HTTP/1.1" 200 OK
+Starting Zenith Absolute Sequential Pipeline...
+INFO:     127.0.0.1:57649 - "POST /process HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60467 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57649 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62504 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57649 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60467 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62504 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60467 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57649 - "GET /health HTTP/1.1" 200 OK
+Starting Zenith Absolute Sequential Pipeline...
+INFO:     127.0.0.1:57649 - "POST /process HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62504 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57649 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60467 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62504 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60467 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49828 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62504 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49828 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60467 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62504 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60467 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49828 - "GET /health HTTP/1.1" 200 OK
+Starting Zenith Absolute Sequential Pipeline...
+INFO:     127.0.0.1:49828 - "POST /process HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62504 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49828 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60467 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62504 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60467 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49828 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62504 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49828 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60467 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62504 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60467 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49828 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49828 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49828 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56422 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49828 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55371 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56422 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64127 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52234 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56422 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52234 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64127 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56422 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64127 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52234 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56422 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52234 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51153 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56422 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51153 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52234 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56422 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52234 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51153 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56422 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51153 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52234 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56422 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52234 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52234 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56422 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59760 - "GET /health HTTP/1.1" 200 OK

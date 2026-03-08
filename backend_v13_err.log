@@ -1,0 +1,458 @@
+D:\hackthon\main.py:23: DeprecationWarning: 
+        on_event is deprecated, use lifespan event handlers instead.
+
+        Read more about it in the
+        [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+        
+  @app.on_event("startup")
+INFO:     Started server process [24652]
+INFO:     Waiting for application startup.
+Loading weights:   0%|          | 0/515 [00:00<?, ?it/s]Loading weights: 100%|##########| 515/515 [00:00<00:00, 6701.41it/s]
+Loading weights:   0%|          | 0/104 [00:00<?, ?it/s]Loading weights: 100%|##########| 104/104 [00:00<00:00, 5227.42it/s]
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|##########| 391/391 [00:00<00:00, 6297.32it/s]
+[1mBertForTokenClassification LOAD REPORT[0m from: dbmdz/bert-large-cased-finetuned-conll03-english
+Key                      | Status     |  | 
+-------------------------+------------+--+-
+bert.pooler.dense.bias   | UNEXPECTED |  | 
+bert.pooler.dense.weight | UNEXPECTED |  | 
+
+[3mNotes:
+- UNEXPECTED[3m	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.[0m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|##########| 105/105 [00:00<00:00, 23026.35it/s]
+[1mRobertaForSequenceClassification LOAD REPORT[0m from: j-hartmann/emotion-english-distilroberta-base
+Key                             | Status     |  | 
+--------------------------------+------------+--+-
+roberta.embeddings.position_ids | UNEXPECTED |  | 
+
+[3mNotes:
+- UNEXPECTED[3m	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.[0m
+Please make sure the generation config includes `forced_bos_token_id=0`. 
+Loading weights:   0%|          | 0/358 [00:00<?, ?it/s]Loading weights: 100%|##########| 358/358 [00:00<00:00, 35243.77it/s]
+The tied weights mapping and config for this model specifies to tie model.shared.weight to model.decoder.embed_tokens.weight, but both are present in the checkpoints, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning
+The tied weights mapping and config for this model specifies to tie model.shared.weight to model.encoder.embed_tokens.weight, but both are present in the checkpoints, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|##########| 103/103 [00:00<00:00, 37079.50it/s]
+[1mBertModel LOAD REPORT[0m from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  | 
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  | 
+
+[3mNotes:
+- UNEXPECTED[3m	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.[0m
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\transformers\generation\utils.py:1575: UserWarning: Unfeasible length constraints: `min_length` (56) is larger than the maximum possible length (24). Generation will stop at the defined maximum length. You should decrease the minimum length and/or increase the maximum length.
+  warnings.warn(
+C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\transformers\generation\utils.py:1575: UserWarning: Unfeasible length constraints: `min_length` (56) is larger than the maximum possible length (26). Generation will stop at the defined maximum length. You should decrease the minimum length and/or increase the maximum length.
+  warnings.warn(
+C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\transformers\generation\utils.py:1575: UserWarning: Unfeasible length constraints: `min_length` (56) is larger than the maximum possible length (25). Generation will stop at the defined maximum length. You should decrease the minimum length and/or increase the maximum length.
+  warnings.warn(
+C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\transformers\generation\utils.py:1575: UserWarning: Unfeasible length constraints: `min_length` (56) is larger than the maximum possible length (22). Generation will stop at the defined maximum length. You should decrease the minimum length and/or increase the maximum length.
+  warnings.warn(
+C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\transformers\generation\utils.py:1575: UserWarning: Unfeasible length constraints: `min_length` (56) is larger than the maximum possible length (28). Generation will stop at the defined maximum length. You should decrease the minimum length and/or increase the maximum length.
+  warnings.warn(
+Exception in callback _ProactorBasePipeTransport._call_connection_lost()
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost()>
+Traceback (most recent call last):
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\asyncio\events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\transformers\generation\utils.py:1575: UserWarning: Unfeasible length constraints: `min_length` (56) is larger than the maximum possible length (20). Generation will stop at the defined maximum length. You should decrease the minimum length and/or increase the maximum length.
+  warnings.warn(
+Exception in callback _ProactorBasePipeTransport._call_connection_lost()
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost()>
+Traceback (most recent call last):
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\asyncio\events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+Exception in callback _ProactorBasePipeTransport._call_connection_lost()
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost()>
+Traceback (most recent call last):
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\asyncio\events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+Exception in callback _ProactorBasePipeTransport._call_connection_lost()
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost()>
+Traceback (most recent call last):
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\asyncio\events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+Exception in callback _ProactorBasePipeTransport._call_connection_lost()
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost()>
+Traceback (most recent call last):
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\asyncio\events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+Exception in callback _ProactorBasePipeTransport._call_connection_lost()
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost()>
+Traceback (most recent call last):
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\asyncio\events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+Exception in callback _ProactorBasePipeTransport._call_connection_lost()
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost()>
+Traceback (most recent call last):
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\asyncio\events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+Exception in callback _ProactorBasePipeTransport._call_connection_lost()
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost()>
+Traceback (most recent call last):
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\asyncio\events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+D:\hackthon\main.py:31: DeprecationWarning: 
+        on_event is deprecated, use lifespan event handlers instead.
+
+        Read more about it in the
+        [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+        
+  @app.on_event("startup")
+INFO:     Started server process [16128]
+INFO:     Waiting for application startup.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/515 [00:00<?, ?it/s]Loading weights:  34%|###3      | 175/515 [00:00<00:00, 1749.11it/s]Loading weights:  68%|######7   | 350/515 [00:00<00:00, 1734.76it/s]Loading weights: 100%|##########| 515/515 [00:00<00:00, 1778.64it/s]
+D:\hackthon\main.py:31: DeprecationWarning: 
+        on_event is deprecated, use lifespan event handlers instead.
+
+        Read more about it in the
+        [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+        
+  @app.on_event("startup")
+INFO:     Started server process [28488]
+INFO:     Waiting for application startup.
+Loading weights:   0%|          | 0/515 [00:00<?, ?it/s]Loading weights:  27%|##6       | 139/515 [00:00<00:00, 1363.10it/s]Loading weights:  55%|#####5    | 284/515 [00:00<00:00, 1397.06it/s]Loading weights:  82%|########2 | 424/515 [00:00<00:00, 1362.45it/s]Loading weights: 100%|##########| 515/515 [00:00<00:00, 1621.31it/s]
+Loading weights:   0%|          | 0/104 [00:00<?, ?it/s]Loading weights: 100%|##########| 104/104 [00:00<00:00, 2507.86it/s]
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:  67%|######7   | 262/391 [00:00<00:00, 2616.17it/s]Loading weights: 100%|##########| 391/391 [00:00<00:00, 2652.21it/s]
+[1mBertForTokenClassification LOAD REPORT[0m from: dbmdz/bert-large-cased-finetuned-conll03-english
+Key                      | Status     |  | 
+-------------------------+------------+--+-
+bert.pooler.dense.weight | UNEXPECTED |  | 
+bert.pooler.dense.bias   | UNEXPECTED |  | 
+
+[3mNotes:
+- UNEXPECTED[3m	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.[0m
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|##########| 105/105 [00:00<00:00, 9804.79it/s]
+[1mRobertaForSequenceClassification LOAD REPORT[0m from: j-hartmann/emotion-english-distilroberta-base
+Key                             | Status     |  | 
+--------------------------------+------------+--+-
+roberta.embeddings.position_ids | UNEXPECTED |  | 
+
+[3mNotes:
+- UNEXPECTED[3m	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.[0m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Please make sure the generation config includes `forced_bos_token_id=0`. 
+Loading weights:   0%|          | 0/358 [00:00<?, ?it/s]Loading weights: 100%|##########| 358/358 [00:00<00:00, 7345.58it/s]
+The tied weights mapping and config for this model specifies to tie model.shared.weight to model.decoder.embed_tokens.weight, but both are present in the checkpoints, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning
+The tied weights mapping and config for this model specifies to tie model.shared.weight to model.encoder.embed_tokens.weight, but both are present in the checkpoints, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|##########| 103/103 [00:00<00:00, 1452.26it/s]
+[1mBertModel LOAD REPORT[0m from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  | 
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  | 
+
+[3mNotes:
+- UNEXPECTED[3m	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.[0m
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+D:\hackthon\main.py:31: DeprecationWarning: 
+        on_event is deprecated, use lifespan event handlers instead.
+
+        Read more about it in the
+        [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+        
+  @app.on_event("startup")
+INFO:     Started server process [26456]
+INFO:     Waiting for application startup.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/515 [00:00<?, ?it/s]Loading weights:  53%|#####3    | 273/515 [00:00<00:00, 2727.68it/s]Loading weights: 100%|##########| 515/515 [00:00<00:00, 2659.13it/s]
+Loading weights:   0%|          | 0/104 [00:00<?, ?it/s]Loading weights: 100%|##########| 104/104 [00:00<00:00, 3251.25it/s]
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|##########| 391/391 [00:00<00:00, 5084.32it/s]
+[1mBertForTokenClassification LOAD REPORT[0m from: dbmdz/bert-large-cased-finetuned-conll03-english
+Key                      | Status     |  | 
+-------------------------+------------+--+-
+bert.pooler.dense.bias   | UNEXPECTED |  | 
+bert.pooler.dense.weight | UNEXPECTED |  | 
+
+[3mNotes:
+- UNEXPECTED[3m	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.[0m
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|##########| 105/105 [00:00<00:00, 25203.27it/s]
+[1mRobertaForSequenceClassification LOAD REPORT[0m from: j-hartmann/emotion-english-distilroberta-base
+Key                             | Status     |  | 
+--------------------------------+------------+--+-
+roberta.embeddings.position_ids | UNEXPECTED |  | 
+
+[3mNotes:
+- UNEXPECTED[3m	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.[0m
+Please make sure the generation config includes `forced_bos_token_id=0`. 
+Loading weights:   0%|          | 0/358 [00:00<?, ?it/s]Loading weights: 100%|##########| 358/358 [00:00<00:00, 17820.57it/s]
+The tied weights mapping and config for this model specifies to tie model.shared.weight to model.decoder.embed_tokens.weight, but both are present in the checkpoints, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning
+The tied weights mapping and config for this model specifies to tie model.shared.weight to model.encoder.embed_tokens.weight, but both are present in the checkpoints, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|##########| 103/103 [00:00<00:00, 4907.29it/s]
+[1mBertModel LOAD REPORT[0m from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  | 
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  | 
+
+[3mNotes:
+- UNEXPECTED[3m	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.[0m
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+D:\hackthon\main.py:118: PydanticDeprecatedSince20: The `dict` method is deprecated; use `model_dump` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  data = config.dict()
+D:\hackthon\main.py:31: DeprecationWarning: 
+        on_event is deprecated, use lifespan event handlers instead.
+
+        Read more about it in the
+        [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+        
+  @app.on_event("startup")
+INFO:     Started server process [27476]
+INFO:     Waiting for application startup.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/515 [00:00<?, ?it/s]Loading weights: 100%|##########| 515/515 [00:00<00:00, 8541.49it/s]
+Loading weights:   0%|          | 0/104 [00:00<?, ?it/s]Loading weights: 100%|##########| 104/104 [00:00<00:00, 8587.27it/s]
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|##########| 391/391 [00:00<00:00, 8716.17it/s]
+[1mBertForTokenClassification LOAD REPORT[0m from: dbmdz/bert-large-cased-finetuned-conll03-english
+Key                      | Status     |  | 
+-------------------------+------------+--+-
+bert.pooler.dense.weight | UNEXPECTED |  | 
+bert.pooler.dense.bias   | UNEXPECTED |  | 
+
+[3mNotes:
+- UNEXPECTED[3m	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.[0m
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|##########| 105/105 [00:00<00:00, 29313.23it/s]
+[1mRobertaForSequenceClassification LOAD REPORT[0m from: j-hartmann/emotion-english-distilroberta-base
+Key                             | Status     |  | 
+--------------------------------+------------+--+-
+roberta.embeddings.position_ids | UNEXPECTED |  | 
+
+[3mNotes:
+- UNEXPECTED[3m	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.[0m
+Please make sure the generation config includes `forced_bos_token_id=0`. 
+Loading weights:   0%|          | 0/358 [00:00<?, ?it/s]Loading weights: 100%|##########| 358/358 [00:00<00:00, 26270.81it/s]
+The tied weights mapping and config for this model specifies to tie model.shared.weight to model.decoder.embed_tokens.weight, but both are present in the checkpoints, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning
+The tied weights mapping and config for this model specifies to tie model.shared.weight to model.encoder.embed_tokens.weight, but both are present in the checkpoints, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning
+  0%|                                              | 0.00/72.1M [00:00<?, ?iB/s]  0%|                                      | 32.0k/72.1M [00:00<03:54, 322kiB/s]  0%|                                      | 64.0k/72.1M [00:00<03:56, 320kiB/s]  0%|                                       | 128k/72.1M [00:00<03:54, 321kiB/s]  0%|1                                      | 192k/72.1M [00:00<03:00, 418kiB/s]  0%|1                                      | 240k/72.1M [00:00<03:01, 415kiB/s]  0%|1                                      | 288k/72.1M [00:00<03:06, 403kiB/s]  0%|1                                      | 336k/72.1M [00:00<03:05, 405kiB/s]  1%|2                                      | 384k/72.1M [00:01<03:06, 404kiB/s]  1%|2                                      | 432k/72.1M [00:01<03:06, 404kiB/s]  1%|2                                      | 496k/72.1M [00:01<02:52, 436kiB/s]  1%|2                                      | 544k/72.1M [00:01<02:47, 447kiB/s]  1%|3                                      | 608k/72.1M [00:01<02:43, 459kiB/s]  1%|3                                      | 672k/72.1M [00:01<02:29, 501kiB/s]  1%|3                                      | 736k/72.1M [00:01<02:23, 520kiB/s]  1%|4                                      | 800k/72.1M [00:01<02:19, 537kiB/s]  1%|4                                      | 856k/72.1M [00:01<02:19, 536kiB/s]  1%|4                                      | 928k/72.1M [00:02<02:11, 568kiB/s]  1%|5                                     | 0.98M/72.1M [00:02<02:03, 603kiB/s]  1%|5                                     | 1.06M/72.1M [00:02<01:58, 631kiB/s]  2%|5                                     | 1.12M/72.1M [00:02<01:58, 629kiB/s]  2%|6                                     | 1.20M/72.1M [00:02<01:55, 643kiB/s]  2%|6                                     | 1.30M/72.1M [00:02<01:45, 703kiB/s]  2%|7                                     | 1.37M/72.1M [00:02<01:48, 680kiB/s]  2%|7                                     | 1.45M/72.1M [00:02<01:45, 703kiB/s]  2%|8                                     | 1.55M/72.1M [00:02<01:37, 758kiB/s]  2%|8                                     | 1.64M/72.1M [00:03<01:35, 776kiB/s]  2%|9                                     | 1.72M/72.1M [00:03<01:36, 768kiB/s]  3%|9                                     | 1.83M/72.1M [00:03<01:28, 835kiB/s]  3%|#                                     | 1.94M/72.1M [00:03<01:22, 896kiB/s]  3%|#                                     | 2.03M/72.1M [00:03<01:22, 893kiB/s]  3%|#1                                    | 2.14M/72.1M [00:03<01:19, 927kiB/s]  3%|#1                                    | 2.25M/72.1M [00:03<01:16, 960kiB/s]  3%|#2                                   | 2.36M/72.1M [00:03<01:12, 1.01MiB/s]  3%|#2                                   | 2.47M/72.1M [00:03<01:09, 1.04MiB/s]  4%|#3                                   | 2.59M/72.1M [00:04<01:07, 1.07MiB/s]  4%|#3                                   | 2.70M/72.1M [00:04<01:08, 1.07MiB/s]  4%|#4                                   | 2.83M/72.1M [00:04<01:05, 1.11MiB/s]  4%|#5                                   | 2.97M/72.1M [00:04<01:02, 1.17MiB/s]  4%|#5                                   | 3.11M/72.1M [00:04<00:57, 1.25MiB/s]  5%|#6                                   | 3.25M/72.1M [00:04<00:56, 1.28MiB/s]  5%|#7                                   | 3.39M/72.1M [00:04<00:56, 1.27MiB/s]  5%|#8                                   | 3.53M/72.1M [00:04<00:54, 1.32MiB/s]  5%|#9                                   | 3.70M/72.1M [00:04<00:50, 1.41MiB/s]  5%|#9                                   | 3.88M/72.1M [00:05<00:49, 1.46MiB/s]  6%|##                                   | 4.05M/72.1M [00:05<00:46, 1.52MiB/s]  6%|##1                                  | 4.20M/72.1M [00:05<00:46, 1.53MiB/s]  6%|##2                                  | 4.38M/72.1M [00:05<00:44, 1.60MiB/s]  6%|##3                                  | 4.55M/72.1M [00:05<00:43, 1.64MiB/s]  7%|##4                                  | 4.73M/72.1M [00:05<00:40, 1.73MiB/s]  7%|##5                                  | 4.92M/72.1M [00:05<00:39, 1.77MiB/s]  7%|##6                                  | 5.09M/72.1M [00:05<00:39, 1.78MiB/s]  7%|##7                                  | 5.30M/72.1M [00:05<00:37, 1.86MiB/s]  8%|##8                                  | 5.48M/72.1M [00:06<00:37, 1.88MiB/s]  8%|##9                                  | 5.69M/72.1M [00:06<00:37, 1.84MiB/s]  8%|###                                  | 5.89M/72.1M [00:06<00:36, 1.89MiB/s]  8%|###1                                 | 6.08M/72.1M [00:06<00:37, 1.85MiB/s]  9%|###2                                 | 6.28M/72.1M [00:06<00:36, 1.91MiB/s]  9%|###3                                 | 6.47M/72.1M [00:06<00:36, 1.90MiB/s]  9%|###4                                 | 6.66M/72.1M [00:06<00:36, 1.89MiB/s] 10%|###5                                 | 6.88M/72.1M [00:06<00:34, 1.97MiB/s] 10%|###6                                 | 7.11M/72.1M [00:06<00:32, 2.09MiB/s] 10%|###7                                 | 7.33M/72.1M [00:06<00:33, 2.05MiB/s] 10%|###8                                 | 7.56M/72.1M [00:07<00:31, 2.15MiB/s] 11%|###9                                 | 7.77M/72.1M [00:07<00:31, 2.13MiB/s] 11%|####1                                | 8.02M/72.1M [00:07<00:30, 2.20MiB/s] 11%|####2                                | 8.27M/72.1M [00:07<00:28, 2.32MiB/s] 12%|####3                                | 8.55M/72.1M [00:07<00:27, 2.46MiB/s] 12%|####5                                | 8.83M/72.1M [00:07<00:25, 2.55MiB/s] 13%|####6                                | 9.08M/72.1M [00:07<00:32, 2.03MiB/s] 13%|####8                                | 9.41M/72.1M [00:07<00:28, 2.33MiB/s] 13%|####9                                | 9.72M/72.1M [00:08<00:26, 2.50MiB/s] 14%|#####1                               | 10.0M/72.1M [00:08<00:24, 2.64MiB/s] 14%|#####2                               | 10.3M/72.1M [00:08<00:23, 2.73MiB/s] 15%|#####4                               | 10.6M/72.1M [00:08<00:23, 2.75MiB/s] 15%|#####5                               | 10.9M/72.1M [00:08<00:22, 2.87MiB/s] 16%|#####7                               | 11.2M/72.1M [00:08<00:21, 2.92MiB/s] 16%|#####9                               | 11.5M/72.1M [00:08<00:20, 3.03MiB/s] 16%|######                               | 11.9M/72.1M [00:08<00:19, 3.20MiB/s] 17%|######2                              | 12.2M/72.1M [00:08<00:19, 3.25MiB/s] 17%|######4                              | 12.6M/72.1M [00:08<00:18, 3.39MiB/s] 18%|######6                              | 12.9M/72.1M [00:09<00:17, 3.48MiB/s] 18%|######8                              | 13.3M/72.1M [00:09<00:16, 3.65MiB/s] 19%|#######                              | 13.7M/72.1M [00:09<00:16, 3.72MiB/s] 20%|#######2                             | 14.1M/72.1M [00:09<00:15, 3.88MiB/s] 20%|#######4                             | 14.5M/72.1M [00:09<00:15, 3.86MiB/s] 21%|#######6                             | 15.0M/72.1M [00:09<00:14, 4.08MiB/s] 21%|#######8                             | 15.4M/72.1M [00:09<00:14, 4.03MiB/s] 22%|########1                            | 15.8M/72.1M [00:09<00:14, 4.18MiB/s] 23%|########3                            | 16.3M/72.1M [00:09<00:13, 4.34MiB/s] 23%|########5                            | 16.7M/72.1M [00:09<00:12, 4.48MiB/s] 24%|########8                            | 17.2M/72.1M [00:10<00:12, 4.51MiB/s] 25%|#########1                           | 17.7M/72.1M [00:10<00:11, 4.85MiB/s] 25%|#########3                           | 18.2M/72.1M [00:10<00:12, 4.69MiB/s] 26%|#########6                           | 18.8M/72.1M [00:10<00:11, 5.04MiB/s] 27%|#########8                           | 19.2M/72.1M [00:10<00:11, 4.98MiB/s] 28%|##########1                          | 19.9M/72.1M [00:10<00:10, 5.31MiB/s] 28%|##########4                          | 20.4M/72.1M [00:10<00:10, 5.26MiB/s] 29%|##########7                          | 21.0M/72.1M [00:10<00:09, 5.49MiB/s] 30%|###########                          | 21.5M/72.1M [00:10<00:09, 5.51MiB/s] 31%|###########3                         | 22.1M/72.1M [00:11<00:09, 5.47MiB/s] 32%|###########6                         | 22.8M/72.1M [00:11<00:08, 5.88MiB/s] 33%|############                         | 23.4M/72.1M [00:11<00:08, 6.20MiB/s] 33%|############3                        | 24.0M/72.1M [00:11<00:08, 6.14MiB/s] 34%|############6                        | 24.7M/72.1M [00:11<00:07, 6.31MiB/s] 35%|#############                        | 25.4M/72.1M [00:11<00:07, 6.47MiB/s] 36%|#############3                       | 26.1M/72.1M [00:11<00:07, 6.54MiB/s] 37%|#############7                       | 26.9M/72.1M [00:11<00:06, 6.91MiB/s] 38%|##############1                      | 27.6M/72.1M [00:11<00:06, 7.14MiB/s] 39%|##############5                      | 28.3M/72.1M [00:11<00:06, 7.25MiB/s] 40%|##############9                      | 29.1M/72.1M [00:12<00:05, 7.52MiB/s] 41%|###############3                     | 29.9M/72.1M [00:12<00:05, 7.59MiB/s] 43%|###############7                     | 30.7M/72.1M [00:12<00:05, 7.86MiB/s] 44%|################2                    | 31.6M/72.1M [00:12<00:05, 8.23MiB/s] 45%|################6                    | 32.5M/72.1M [00:12<00:04, 8.47MiB/s] 46%|#################                    | 33.3M/72.1M [00:12<00:04, 8.38MiB/s] 48%|#################6                   | 34.4M/72.1M [00:12<00:04, 9.18MiB/s] 49%|##################                   | 35.2M/72.1M [00:12<00:04, 8.77MiB/s] 50%|##################6                  | 36.3M/72.1M [00:12<00:03, 9.42MiB/s] 52%|###################1                 | 37.2M/72.1M [00:13<00:03, 9.48MiB/s] 53%|###################6                 | 38.2M/72.1M [00:13<00:03, 9.78MiB/s] 55%|####################1                | 39.3M/72.1M [00:13<00:03, 10.2MiB/s] 56%|####################7                | 40.4M/72.1M [00:13<00:03, 10.4MiB/s] 57%|#####################2               | 41.4M/72.1M [00:13<00:03, 10.4MiB/s] 59%|#####################8               | 42.6M/72.1M [00:13<00:02, 11.0MiB/s] 61%|######################5              | 43.9M/72.1M [00:13<00:02, 11.6MiB/s] 62%|#######################1             | 45.0M/72.1M [00:13<00:02, 11.8MiB/s] 64%|#######################7             | 46.3M/72.1M [00:13<00:02, 12.1MiB/s] 66%|########################3            | 47.5M/72.1M [00:13<00:02, 12.4MiB/s] 68%|#########################            | 48.7M/72.1M [00:14<00:01, 12.3MiB/s] 69%|#########################6           | 50.0M/72.1M [00:14<00:01, 12.6MiB/s] 71%|##########################3          | 51.4M/72.1M [00:14<00:01, 13.0MiB/s] 73%|###########################1         | 52.9M/72.1M [00:14<00:01, 13.9MiB/s] 75%|###########################8         | 54.2M/72.1M [00:14<00:01, 13.8MiB/s] 77%|############################5        | 55.6M/72.1M [00:14<00:02, 7.02MiB/s] 79%|#############################2       | 57.0M/72.1M [00:14<00:01, 8.47MiB/s] 81%|##############################       | 58.5M/72.1M [00:15<00:01, 9.80MiB/s] 83%|##############################8      | 60.0M/72.1M [00:15<00:01, 11.0MiB/s] 85%|###############################6     | 61.6M/72.1M [00:15<00:00, 12.2MiB/s] 88%|################################4    | 63.3M/72.1M [00:15<00:00, 13.5MiB/s] 90%|#################################3   | 65.0M/72.1M [00:15<00:00, 14.5MiB/s] 93%|##################################2  | 66.7M/72.1M [00:15<00:00, 15.3MiB/s] 95%|###################################1 | 68.5M/72.1M [00:15<00:00, 16.4MiB/s] 97%|#################################### | 70.2M/72.1M [00:15<00:00, 16.5MiB/s]100%|####################################9| 72.0M/72.1M [00:15<00:00, 17.3MiB/s]100%|#####################################| 72.1M/72.1M [00:15<00:00, 4.76MiB/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|##########| 103/103 [00:00<00:00, 8253.51it/s]
+[1mBertModel LOAD REPORT[0m from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  | 
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  | 
+
+[3mNotes:
+- UNEXPECTED[3m	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.[0m
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\uvicorn\protocols\http\h11_impl.py", line 410, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self.scope, self.receive, self.send
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\uvicorn\middleware\proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\fastapi\applications.py", line 1160, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\applications.py", line 107, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\middleware\errors.py", line 186, in __call__
+    raise exc
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\middleware\cors.py", line 95, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\middleware\cors.py", line 153, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\fastapi\routing.py", line 130, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\fastapi\routing.py", line 116, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\fastapi\routing.py", line 670, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\fastapi\routing.py", line 324, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\hackthon\main.py", line 135, in transcribe_audio_endpoint
+    temp_path = f"temp_{uuid.uuid4()}.wav"
+                        ^^^^
+NameError: name 'uuid' is not defined. Did you forget to import 'uuid'?
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\uvicorn\protocols\http\h11_impl.py", line 410, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self.scope, self.receive, self.send
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\uvicorn\middleware\proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\fastapi\applications.py", line 1160, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\applications.py", line 107, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\middleware\errors.py", line 186, in __call__
+    raise exc
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\middleware\cors.py", line 95, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\middleware\cors.py", line 153, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\fastapi\routing.py", line 130, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\fastapi\routing.py", line 116, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\fastapi\routing.py", line 670, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\fastapi\routing.py", line 324, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\hackthon\main.py", line 135, in transcribe_audio_endpoint
+    temp_path = f"temp_{uuid.uuid4()}.wav"
+                        ^^^^
+NameError: name 'uuid' is not defined. Did you forget to import 'uuid'?
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\uvicorn\protocols\http\h11_impl.py", line 410, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self.scope, self.receive, self.send
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\uvicorn\middleware\proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\fastapi\applications.py", line 1160, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\applications.py", line 107, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\middleware\errors.py", line 186, in __call__
+    raise exc
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\middleware\cors.py", line 95, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\middleware\cors.py", line 153, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\fastapi\routing.py", line 130, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\fastapi\routing.py", line 116, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\fastapi\routing.py", line 670, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\Intel\AppData\Local\Programs\Python\Python314\Lib\site-packages\fastapi\routing.py", line 324, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\hackthon\main.py", line 135, in transcribe_audio_endpoint
+    temp_path = f"temp_{uuid.uuid4()}.wav"
+                        ^^^^
+NameError: name 'uuid' is not defined. Did you forget to import 'uuid'?

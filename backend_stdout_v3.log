@@ -1,0 +1,48 @@
+Initializing NLP Engine Models...
+Loading Sentiment Analyzer...
+Sentiment Analyzer Loaded.
+Initializing T5-Small Intelligence Node...
+Loading T5 Tokenizer...
+Loading T5 Model...
+T5 Model Loaded.
+Loading Language Detector...
+Language Detector Loaded.
+Initializing Whisper-Tiny STT Node...
+Loading Embedding Models...
+Embeddings Loaded.
+INFO:     127.0.0.1:59212 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57748 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57748 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59212 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59212 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57748 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57748 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61842 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61842 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57748 - "GET /health HTTP/1.1" 200 OK
+Starting Zenith Absolute Sequential Pipeline...
+INFO:     127.0.0.1:61846 - "POST /process HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57748 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61842 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57748 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61842 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61842 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57748 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57748 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61842 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61842 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57748 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57748 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61842 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61842 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61842 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61842 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61842 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61842 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64819 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64819 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61842 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61842 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64819 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64819 - "GET /email_logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61842 - "GET /health HTTP/1.1" 200 OK
